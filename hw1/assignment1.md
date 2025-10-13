@@ -217,7 +217,27 @@ for name, params in sorted_models:
 
 1. 之前就研究过一段时间的linux（本地有），所以配置还是比较轻松的。上云主机开了个开箱即用的Ubuntu
 
-![image-20251004011211467](assignment1.assets/image-20251004011211467.png)![image-20251004011232484](assignment1.assets/image-20251004011232484.png)
+![image-20251006160919902](assignment1.assets/image-20251006160919902.png)
+
+（之前在超算平台做的云主机，这里懒得弄美化了）
+
+2. ssh远程连接
+
+![image-20251006163905297](assignment1.assets/image-20251006163905297.png)
+
+3. 连接网关
+
+![image-20251006164804880](assignment1.assets/image-20251006164804880.png)
+
+---
+
+本地部署用了DeepSeek-R1-Distill-Qwen-32B-Q4_K_M.gguf，之前看教程用的all in llm部署，换了lm studio试一下感觉确实很方便。
+
+![image-20251007235900981](assignment1.assets/image-20251007235900981.png)
+
+![image-20251008001518511](assignment1.assets/image-20251008001518511.png)
+
+---
 
 ### Q6. 阅读《Build a Large Language Model (From Scratch)》第一章
 
@@ -226,7 +246,13 @@ for name, params in sorted_models:
 > 请整理你的学习笔记。这应该包括但不限于对第一章核心概念的理解、关键术语的解析、学习过程中的思考与启发，以及尚存的疑问与反思。通过系统梳理，不仅有助于巩固自身理解，也希望为其他学习者提供有价值的参考。
 >
 
+LLM（大语言模型）是使用**Transformer**架构的一种**生成式人工智能**
 
+创建LLM的通用过程包括**预训练**和**微调**。LLM的第一个训练阶段也称为**预训练**，由此创建一个初始的预训练LLM，通常称为**基础模型**。在获得预训练的LLM之后，我们可以在带标签的数据上进一步训练LLM，这也被称为**微调**。两种最流行的LLM微调类别是**指令微调**和**分类微调**。
+
+ransformer架构由两个子模块组成：一个**编码器**和一个**解码器**。
+
+**GPT**则专注于原始Transformer架构的解码器部分，专为需要生成文本的任务而设计。这些模型擅长执行**零样本**和**少样本**学习任务。执行模型未经过明确训练的任务的能力被称为**涌现行为**。
 
 ---
 
