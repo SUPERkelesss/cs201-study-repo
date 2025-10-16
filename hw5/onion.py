@@ -13,10 +13,8 @@ for cover in range(covers//2):
     summ += sum([onion[x][cover] for x in range(covers-cover-1, cover, -1)])
     if summ > max_sum:
         max_sum = summ
-    print(summ)
 
 if (covers%2 == 1) and (onion[covers//2][covers//2] > max_sum):
     max_sum = onion[covers//2][covers//2]
-    print(onion[covers//2][covers//2])
 
 print(max_sum)
